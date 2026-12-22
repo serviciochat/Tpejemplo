@@ -70,6 +70,25 @@ h1 span{display:block;color:var(--gold);font-style:italic}
 .footer{display:flex;justify-content:space-between;padding:20px 7% 25px;color:#718195;font-size:10px;letter-spacing:.12em;text-transform:uppercase}
 @media(max-width:760px){.page{width:calc(100% - 20px);margin:10px auto}.card{border-radius:20px}.topline{padding:25px 25px 0}.edition{font-size:8px}.content{grid-template-columns:1fr;padding:48px 8% 22px;gap:0}.visual{min-height:310px;grid-row:1}.blueprint{height:300px;width:300px}.visual:before{width:240px;height:240px}.visual:after{width:290px}.tag-a{right:0;top:20px}.tag-b{left:0;bottom:20px}.intro{font-size:14px}.qr-section{padding:22px 8%;flex-wrap:wrap}.qr-copy{flex:1;min-width:180px}.socials{width:100%;justify-content:flex-end}.footer{padding:18px 8% 22px;font-size:8px}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;scroll-behavior:auto!important;transition:none!important}}
+
+/* QR layout: one centered code, without the redundant outer white frame */
+.qr-section{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:22px;text-align:center}
+.qr-copy{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;width:100%}
+.qr-copy>div:last-child{max-width:340px}
+.qr-wrap{width:148px;height:148px;padding:0;background:transparent;border:0;border-radius:0;box-shadow:none;display:grid;place-items:center;flex:none}
+.qr-wrap a{display:grid;place-items:center;width:100%;height:100%}
+.qr-wrap svg{width:148px;height:148px;display:block;background:#fff;border-radius:5px;shape-rendering:crispEdges}
+.qr-copy strong{font-size:21px}
+.qr-copy small{line-height:1.55}
+.qr-hint{margin-top:8px}
+.socials{width:100%;justify-content:center}
+@media(max-width:760px){
+ .qr-section{padding:24px 8%;flex-direction:column;align-items:center;gap:20px}
+ .qr-copy{width:100%;flex-direction:column;align-items:center;gap:13px}
+ .qr-wrap{width:140px;height:140px}
+ .qr-wrap svg{width:140px;height:140px}
+ .socials{width:100%;justify-content:center}
+}
 </style>
 </head>
 <body>
