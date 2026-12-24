@@ -23,7 +23,7 @@ export const DATA = {
       { text: 'Open till 2am', x: '78%', y: '79%', r: -6 }
     ],
     pizza: 'https://cuisinecaucasienne.fr/products/pizza-margherita.png',
-    rider: 'https://assets.uberdesigner.ai/pizzeria-ejemplo/courier.webp',
+    rider: 'https://assets.uberdesigner.ai/hot-slice/courier.webp',
     /* loose toppings: kind, position, size in design px, base angle, float period in seconds */
     bits: [
       { k: 'basil', x: '21%', y: '60%', s: 54, a: -24, t: 7 }, { k: 'pep', x: '24%', y: '76%', s: 46, a: 0, t: 5.5 },
@@ -41,7 +41,7 @@ export const DATA = {
   conveyor: [
     { tile: 'var(--c-tomato)', image: 'https://www.globeimporters.com.au/cdn/shop/files/Social_aPizza_2_2048x.png?v=1780278389', alt: 'Margherita pizza' },
     { tile: 'var(--c-ink)', ink: 'var(--c-yellow)', big: '450°', note: ['Oak and beech', 'One oven'] },
-    { tile: 'var(--c-yellow)', image: 'https://assets.uberdesigner.ai/pizzeria-ejemplo/courier.webp', art: true, alt: 'Courier on a red scooter' },
+    { tile: 'var(--c-yellow)', image: 'https://assets.uberdesigner.ai/hot-slice/courier.webp', art: true, alt: 'Courier on a red scooter' },
     { tile: 'var(--c-basil)', image: 'https://artisanbakerylondon.com/cdn/shop/products/29ff9390-de7c-4701-83f4-a25a5180804e_1200x.jpg?v=1648307303', alt: 'Vegetable pizza' },
     { tile: 'var(--c-paper)', ink: 'var(--c-tomato)', big: '48h', note: ['Slow dough', 'Every day'] },
     { tile: 'var(--c-yellow)', image: 'https://www.pizzeriaata.com/signature-pizzas.png', alt: 'Spicy salami pizza' },
