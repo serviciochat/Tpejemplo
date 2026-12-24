@@ -35,7 +35,7 @@ export const DATA = {
   ribbon: ['Hot in 25 minutes', 'Or it’s on us', 'Wood-fired since 2016', 'Slices from $4'],
   about: {
     label: 'About the kitchen',
-    text: 'We’re a small pizzeria on Fulton Street with one wood-fired oven and a serious clock habit. The dough rests for 48 hours, a pie bakes in 90 seconds, and then somebody on a scooter gets it to your door while it’s still too hot to eat.',
+    text: 'We are a small pizzeria in Venezuela. We are open all day. Come and try our pizza! We also offer delivery. Try our pizza now!',
     facts: [{ text: '48h dough', r: 5 }, { text: 'Wood-fired at 450°', r: -6 }, { text: '12 000 slices a month', r: 4 }]
   },
   conveyor: [
@@ -60,7 +60,7 @@ export const DATA = {
       { name: 'Honey Bianca', desc: 'Four cheeses · Hot honey', price: 17, tags: ['Spicy', 'New'], tile: 'var(--c-sand)', image: 'https://antonioorlanduccio.com/pizzas/margherita.png' },
       { name: 'Fun Guy', desc: 'Mushrooms · Garlic cream · Thyme', price: 16, tags: ['Veggie', 'New'], tile: 'var(--c-yellow)', image: 'https://s.afisha.ru/mediastorage/7e/9c/def8f8267f774f54b47c1bb59c7e.jpg' }
     ] as MenuItem[],
-    end: { title: ['Can’t pick?', 'Go half and half.'], pills: ['Any two pies', 'Same price'], cta: ['Order now', '#order'] as Link }
+    end: { title: ['Free delivery', 'for the next 48 hours!'], pills: ['Limited-time offer', 'Order today'], cta: ['Order now', '#order'] as Link }
   },
   delivery: {
     label: 'How it works',
@@ -120,7 +120,7 @@ export const DATA = {
     cols: [
       { title: 'Menu', links: [['Today’s menu', '#menu'], ['How it works', '#delivery'], ['Reviews', '#reviews'], ['Questions', '#faq']] as Link[] },
       { title: 'Hours', rows: [['Every day', '11am – 2am'], ['Last order', '1:30am']] },
-      { title: 'Find us', rows: [['214 Fulton St'], ['hey@hotslice.example'], ['Instagram'], ['TikTok']] }
+      { title: 'Find us', rows: [['22 Street, Caracas'], ['hey@hotslice.example'], ['Instagram'], ['TikTok']] }
     ] as { title: string; links?: Link[]; rows?: string[][] }[],
     legal: ['© 2026 Pizzería Ejemplo Pizza Co.', 'Concept site. No pizza was ordered.'],
     brand: 'PIZZERÍA EJEMPLO'
