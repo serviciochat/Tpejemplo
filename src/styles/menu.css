@@ -4,7 +4,7 @@
 .menu-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(2.25rem,4.4vw,4rem) 1.25rem;padding:0 var(--m);margin-top:clamp(2.25rem,5vw,4.5rem)}
 .menu-card[hidden]{display:none}
 .menu-tile{position:relative;aspect-ratio:1/1.18;border-radius:var(--radius);background:var(--tile,var(--c-yellow));display:grid;place-items:center;overflow:hidden;will-change:clip-path,transform}
-.menu-pie{width:80%;transition:transform 700ms var(--ease-out);will-change:transform}
+.menu-pie{width:100%;height:100%;object-fit:cover;border-radius:var(--radius);transition:transform 700ms var(--ease-out);will-change:transform}
 .menu-tags{position:absolute;left:.875rem;top:.875rem;display:flex;gap:.3125rem}
 .menu-tag{display:inline-flex;align-items:center;gap:.375rem;height:1.5rem;padding:0 .625rem;border-radius:62.4375rem;background:var(--c-paper);color:var(--c-ink);font:500 max(11px,.75rem)/1 var(--font-text)}
 .menu-tag::before{content:'';width:.375rem;height:.375rem;border-radius:50%;background:var(--dot,var(--c-ink))}
